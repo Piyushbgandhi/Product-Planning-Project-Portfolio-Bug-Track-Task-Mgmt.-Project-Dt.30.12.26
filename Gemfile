@@ -156,7 +156,7 @@ gem "mcp", "~> 1.11.0"
 
 gem "meta-tags", "~> 2.25.0"
 
-gem "paper_trail", "~> 17.0.0"
+gem "paper_trail", "~> 17.0.1"
 
 # State machine with audit trail
 gem "statesman", "~> 13.4.0"
