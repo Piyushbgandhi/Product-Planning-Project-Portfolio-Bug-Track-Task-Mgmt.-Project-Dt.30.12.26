@@ -426,7 +426,7 @@ gem "googleauth", require: false
 gem "disposable", "~> 0.7.0"
 
 # Used for formula evaluation of calculated values
-gem "dentaku", "~> 4.2.0"
+gem "dentaku", "~> 4.2.2"
 
 # Used for more powerful counter caches
 gem "counter_culture", "~> 3.14"
